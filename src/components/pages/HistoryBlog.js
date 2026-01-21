@@ -38,7 +38,7 @@ const HistoryBlog = ({ setCurrentPage }) => {
   const imageStyle = {
     width: "100%",
     height: "300px",
-    objectFit: "cover"
+    objectFit: "fill"
   };
 
   const contentStyle = {
@@ -60,7 +60,7 @@ const HistoryBlog = ({ setCurrentPage }) => {
             <button
               onClick={() => {
                 setCurrentPage("home");
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 1000, behavior: "smooth" });
               }}
               style={buttonStyle}
             >

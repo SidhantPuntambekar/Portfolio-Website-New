@@ -73,7 +73,8 @@ import React from "react";
 import {
   FaRegEnvelope,
   FaGithub,
-  FaLinkedin,
+  FaLinkedinIn,
+  FaOrcid,
   FaInstagram,
   FaTwitter,
   FaReddit,
@@ -100,7 +101,10 @@ const Header = () => {
             <FaGithub style={iconStyle} />
           </a>
           <a className="social" href="https://www.linkedin.com/in/sidhant-puntambekar/" target="_blank" rel="noreferrer">
-            <FaLinkedin style={iconStyle} />
+            <FaLinkedinIn style={iconStyle} />
+          </a>
+          <a className="social" href="https://orcid.org/0009-0004-2111-3087" target="_blank" rel="noreferrer">
+            <FaOrcid style={iconStyle} />
           </a>
           <a className="social" href="https://www.instagram.com/sidhantnp" target="_blank" rel="noreferrer">
             <FaInstagram style={iconStyle} />

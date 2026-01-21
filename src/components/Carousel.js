@@ -28,6 +28,13 @@ import georgetown from '../img/georgetown.png'
 import washington_monument from '../img/washington_monument.png'
 import acorn_street from '../img/acorn_street.png'
 
+import nassau from '../img/nassau.jpeg'
+import tufts from '../img/tufts.jpeg'
+import forsyth from '../img/forsyth.jpeg'
+import gov_mansion from '../img/govmansion.jpeg'
+import delta_flight_museum from '../img/deltaflightmuseum.jpeg'
+import denver from '../img/denver.jpeg'
+
 const images = [
   { src: badlands, alt: "Badlands National Park, South Dakota, USA" },
   { src: roxborough, alt: "Roxborough State Park, Colorado, USA" },
@@ -38,7 +45,7 @@ const images = [
   { src: maui, alt: "Makena Beach, Maui, Hawaii, USA" },
   { src: marienplatz, alt: "Marienplatz, Munich, Germany" },
   { src: neuschwanstein, alt: "Neuschwanstein Schloss, Schwangau, Germany" },
-  { src: hallstatt, alt: "Hallstatt, Upper Austria, Austra" },
+  { src: hallstatt, alt: "Hallstatt, Upper Austria, Austria" },
   { src: olympiastadion, alt: "Olympic Park, Munich, Germany" },
   { src: salzburg, alt: "Salzburg, Austria" },
   { src: coronado, alt: "Coronado Hotel, San Diego, California, USA" },
@@ -50,7 +57,13 @@ const images = [
   { src: daytona, alt: "Daytona International Speedway, Daytona, Florida, USA" },
   { src: georgetown, alt: "Healey Hall, Georgetown University, Washington DC, USA" },
   { src: washington_monument, alt: "Washington Monument, Washington DC, USA"},
-  { src: acorn_street, alt: "Acorn Street, Beacon Hill, Boston, Massachusetts, USA" }
+  { src: acorn_street, alt: "Acorn Street, Beacon Hill, Boston, Massachusetts, USA" },
+  { src: nassau, alt: "Nassau Hall (Old Nassau), Princeton, New Jersey, USA" },
+  { src: tufts, alt: "Tufts University, Medford, Massachusetts, USA"},
+  { src: forsyth, alt: "Forsyth Park, Savannah, Georgia, USA" },
+  { src: gov_mansion, alt: "Old Governor's Mansion, Milledgeville, Georgia, USA" },
+  { src: delta_flight_museum, alt: "Delta Flight Museum, Atlanta, Georgia, USA" },
+  { src: denver, alt: "Writer Square, Denver, Colorado, USA" },
 ];
 
 const Carousel = () => {
@@ -81,7 +94,7 @@ const Carousel = () => {
     <div className="carousel-container">
       <h2>Photos</h2>
       <h3>Thanks for stopping by!</h3>
-      <h3>Enjoy some of the photos I have taken on my travels!</h3>
+      <h3>Please enjoy some of the photos I have taken on my travels!</h3>
 
       <div className="carousel">
         <button onClick={goToPrevious} className="nav-button">❮</button>

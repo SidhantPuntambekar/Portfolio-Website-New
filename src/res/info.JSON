@@ -5,7 +5,7 @@
       "shortName": "Harvard University",
       "years": "2025 - 2027",
       "imgFileName": "harvardmed.png",
-      "imgSize": "120px",
+      "imgSize": "130px",
       "location": "Boston, MA",
       "descriptor1": "Masters of Medical Sciences in Biomedical Informatics", 
       "website": "https://hms.harvard.edu/"
@@ -15,7 +15,7 @@
       "shortName": "CU Boulder",
       "years": "2019 - 2023",
       "imgFileName": "cu.png",
-      "imgSize": "120px",
+      "imgSize": "140px",
       "location": "Boulder, CO",
       "descriptor1": "Bachelors in Computer Science, Minors in Computational Biology and Molecular, Cellular, and Developmental Biology",
       "descriptor2": "Awards: Discovery Learning Award (Department of Computer Science), 8x Dean's List Recipient",
@@ -154,7 +154,7 @@
         "• Met with CSCI 1300 instructional faculty to design course assignments, projects, and examinations as well as anticipate student difficulties."
       ],
       "imgFileName": "cu.png",
-      "imgSize": "120px",
+      "imgSize": "140px",
       "website": "https://www.colorado.edu/" 
     },
 

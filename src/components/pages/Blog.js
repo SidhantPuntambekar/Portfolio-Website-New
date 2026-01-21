@@ -69,7 +69,7 @@ const Blog = ({ setCurrentPage }) => {
                   variant="text"
                   onClick={() => {
                     setCurrentPage("history");
-                    window.scrollTo({ top: 0, behavior: "smooth" });
+                    window.scrollTo({ top: 1000, behavior: "smooth" });
                   }}
                   sx={buttonStyle}
                 >

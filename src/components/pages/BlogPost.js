@@ -19,7 +19,7 @@ const BlogPost = ({ title, date, content, imageUrls, setCurrentPage }) => {
   const imageStyle = {
     width: "100%",
     height: "350px",
-    objectFit: "cover",
+    objectFit: "fill",
   };
 
   const imageGridStyle = {
@@ -54,7 +54,7 @@ const BlogPost = ({ title, date, content, imageUrls, setCurrentPage }) => {
       <button 
         onClick={() => {
                     setCurrentPage("blog");
-                    window.scrollTo({ top: 0, behavior: "smooth" });
+                    window.scrollTo({ top: 1000, behavior: "smooth" });
                 }} 
         style={buttonStyle}>
         Back to Blog
