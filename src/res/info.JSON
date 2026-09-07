@@ -38,13 +38,27 @@
 
   "experiences": [
     {
+      "organization": "Abbott Cancer Diagnostics",
+      "role": "Bioinformatics AI/ML Intern · San Diego, California",
+      "years": "May 2026 - August 2026",
+      "bullets": [
+        "• Built five regression model architectures (LightGBM, Beta, Poisson, Negative Binomial, and OLS) in Python to predict Clonal Hematopoiesis of Indeterminate Potential (CHIP) variant recurrence across 3,376 variant sites from 2,323 liquid biopsy specimens, informing tumor-vs-CHIP variant classification for the Cancerguard MCED assay.",
+        "• Engineered functional selection features from AlphaMissense pathogenicity and GERP conservation scores, resulting in a 56% relative improvement in Spearman-ranked predictive correlation (ρ = 0.32 to 0.50) of CHIP variant recurrence over a sequence-context-only baseline.",
+        "• Benchmarked DNA language model embeddings (AIDO.DNA-300M, Evo2) against hand-engineered genomic features for CHIP recurrence prediction, finding pretrained embeddings underperformed simpler selection features and redirecting the modeling strategy toward interpretable feature engineering.",
+        "• Performed gene-stratified robustness analyses across sample weighting and rare-variant handling schemes to validate model generalizability, isolating TP53 as the strongest single-gene predictive signal at more than double the correlation of non-TP53 genes (ρ = 0.66 vs. 0.30)."
+      ],
+      "imgFileName": "abbott.png",
+      "imgSize": "120px",
+      "website": "https://www.abbott.com/"
+    },
+    {
       "organization": "Boston Children's Hospital",
       "role": "Bioinformatician · Boston, Massachusetts",
-      "years": "June 2024 - Present",
+      "years": "June 2024 - May 2026",
       "bullets": [
-        "• Maintain computational pipeline for eQTL discovery in immune cells from steroid sensitive nephrotic syndrome patients leveraging bulk RNA-seq, WGS, PCA, and bayesian prior analysis for eGene fine mapping.",
-        "• Develop high-level software design and code for the Biobank to Illuminate the Genomics of Kidney Diseases (BIGKiDs) study through an interactive R Shiny web application.",
-        "• Mentor pediatric nephrology medical research fellows in creating code implementations for nephrotic syndrome research projects adhering to software development best practices as well as rigorous unit and regression testing."
+        "• Built and maintained computational eQTL discovery pipelines (whole-blood bulk RNA-seq + WGS) for 211 steroid-sensitive nephrotic syndrome patients using eGene fine-mapping with PCA, ATAC-seq annotations, and Bayesian statistical prior analysis.",
+        "• Analyzed the Mass General Brigham Biobank database comprising 65,000+ patients investigating nephrotic syndrome clinical outcomes through ICD-10 codes, PCA, and k-nearest neighbors’ classification for APOL1 high-risk and low-risk genotypes.",
+        "• Developed a computable phenotype for nephrotic syndrome from the Boston Children's PrecisionLink Biobank, utilizing medical labs and 30 ICD-10 codes from 490+ patients for classification of new nephrotic syndrome cases using XGBoost ensemble models."
       ],
       "imgFileName": "bch.png",
       "imgSize": "120px",
@@ -54,9 +68,9 @@
     {
       "organization": "Broad Institute of MIT and Harvard",
       "role": "Affiliated Researcher, Kidney Disease Initiative · Boston, Massachusetts",
-      "years": "June 2024 - Present",
+      "years": "June 2024 - May 2026",
       "bullets": [
-        "• Collaborate with kidney disease initiative researchers at the Broad Institute in weekly lab meetings by sharing analysis results and brainstorming ideas for future collaborative projects."
+        "• Collaborated with kidney disease initiative researchers at the Broad Institute in weekly lab meetings by sharing analysis results and brainstorming ideas for future collaborative projects."
       ],
       "imgFileName": "broad.png",
       "imgSize": "120px",

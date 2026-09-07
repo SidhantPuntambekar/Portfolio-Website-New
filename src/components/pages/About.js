@@ -81,7 +81,7 @@
 // export default About;
 
 import React from "react";
-import Resume from "../../res/SidhantPuntambekarResume2025-2026.pdf";
+import Resume from "../../res/SidhantPuntambekarResume2026-2027.pdf";
 
 const About = () => {
   const containerStyle = {
@@ -137,7 +137,7 @@ const About = () => {
           While I mainly spend most of my time working and researching at the intersection of these two fields, I also enjoy learning about all sorts of topics in science, technology, engineering, math, history, and geography.
         </h4>
         <h4 style={textStyle}>
-          Currently, I am a masters student in biomedical informatics at Harvard Medical School in Boston, Massachusetts. I also work as a bioinformatician at Boston Children's Hospital. Although I call Boston home for the moment, I am originally from Boulder, Colorado and have previously lived in San Diego, California.
+          Currently, I am a masters student in biomedical informatics at Harvard Medical School in Boston, Massachusetts. I also work as a bioinformatics AI / ML engineer at Abbott Cancer Diagnostics. Although I call Boston home for the moment, I am originally from Boulder, Colorado and have previously lived in San Diego, California.
         </h4>
         <h4 style={textStyle}>
           Outside of my academic and professional pursuits, I maintain a wide range of interests. I enjoy playing chess and analyzing historical games to refine my own skills, as well as playing several musical instruments, including the electric guitar, piano, and drum kit. I am an avid reader of military history and enjoy learning new languages such as Spanish, German, Hindi, and Marathi. In my free time, I also play basketball, travel internationally, and closely follow Denver-area sports teams (<span style={teamColorStyle("orange")}>Broncos</span>, <span style={teamColorStyle("yellow")}>Nuggets</span>, <span style={teamColorStyle("#FF2400")}>Avalanche</span>, <span style={teamColorStyle("#C0C0C0")}>Rockies</span>). Additionally, I am an avid Formula 1 fan.</h4>

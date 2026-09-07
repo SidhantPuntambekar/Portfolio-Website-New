@@ -1,70 +1,54 @@
 import React, { useState, useEffect } from "react";
 import "./styles.css";
 
-import badlands from '../img/badlands.jpg'
-import roxborough from '../img/roxborough.JPG'
-import lajolla from '../img/lajolla.JPG'
-import yosemite from '../img/yosemite.jpg'
-
-import deathvalley from '../img/deathvalley.jpg'
-import cabo from '../img/cabo.JPG'
-import maui from '../img/maui.jpg'
-import marienplatz from '../img/marienplatz.jpg'
-
-import neuschwanstein from '../img/neuschwanstein.jpg'
-import hallstatt from '../img/hallstatt.jpg'
-import salzburg from '../img/salzburg.jpg'
-import olympiastadion from '../img/olympiastadion.jpg'
-
-import coronado from '../img/coronado.jpeg'
-import delmorro from '../img/elmorro.jpeg'
-import oldsouthchurch from '../img/oldsouthchurch.jpeg'
-import boston from '../img/boston.jpeg'
-
-import pabe_ghat from '../img/pabe_ghat.png'
-import la_jolla_cove from '../img/la_jolla_cove.png'
-import daytona from '../img/daytona.png'
-import georgetown from '../img/georgetown.png'
-import washington_monument from '../img/washington_monument.png'
-import acorn_street from '../img/acorn_street.png'
-
-import nassau from '../img/nassau.jpeg'
-import tufts from '../img/tufts.jpeg'
-import forsyth from '../img/forsyth.jpeg'
-import gov_mansion from '../img/govmansion.jpeg'
-import delta_flight_museum from '../img/deltaflightmuseum.jpeg'
-import denver from '../img/denver.jpeg'
-
-const images = [
-  { src: badlands, alt: "Badlands National Park, South Dakota, USA" },
-  { src: roxborough, alt: "Roxborough State Park, Colorado, USA" },
-  { src: lajolla, alt: "La Jolla, California, USA" },
-  { src: yosemite, alt: "Yosemite National Park, California, USA" },
-  { src: deathvalley, alt: "Death Valley National Park, California, USA" },
-  { src: cabo, alt: "Cabo San Lucas, Baja California Sur, Mexico" },
-  { src: maui, alt: "Makena Beach, Maui, Hawaii, USA" },
-  { src: marienplatz, alt: "Marienplatz, Munich, Germany" },
-  { src: neuschwanstein, alt: "Neuschwanstein Schloss, Schwangau, Germany" },
-  { src: hallstatt, alt: "Hallstatt, Upper Austria, Austria" },
-  { src: olympiastadion, alt: "Olympic Park, Munich, Germany" },
-  { src: salzburg, alt: "Salzburg, Austria" },
-  { src: coronado, alt: "Coronado Hotel, San Diego, California, USA" },
-  { src: delmorro, alt: "Castillo San Felipe Del Morro, San Juan, Puerto Rico, USA" },
-  { src: oldsouthchurch, alt: "Old South Church, Boston, Massachusetts, USA" },
-  { src: boston, alt: "Old State House, Boston, Massachusetts, USA" },
-  { src: pabe_ghat, alt: "Pabe Ghat, Maharashtra, India" },
-  { src: la_jolla_cove, alt: "La Jolla Cove, San Diego, California, USA" },
-  { src: daytona, alt: "Daytona International Speedway, Daytona, Florida, USA" },
-  { src: georgetown, alt: "Healey Hall, Georgetown University, Washington DC, USA" },
-  { src: washington_monument, alt: "Washington Monument, Washington DC, USA"},
-  { src: acorn_street, alt: "Acorn Street, Beacon Hill, Boston, Massachusetts, USA" },
-  { src: nassau, alt: "Nassau Hall (Old Nassau), Princeton, New Jersey, USA" },
-  { src: tufts, alt: "Tufts University, Medford, Massachusetts, USA"},
-  { src: forsyth, alt: "Forsyth Park, Savannah, Georgia, USA" },
-  { src: gov_mansion, alt: "Old Governor's Mansion, Milledgeville, Georgia, USA" },
-  { src: delta_flight_museum, alt: "Delta Flight Museum, Atlanta, Georgia, USA" },
-  { src: denver, alt: "Writer Square, Denver, Colorado, USA" },
+const imageData = [
+  { file: "badlands.jpg", alt: "Badlands National Park, South Dakota, USA" },
+  { file: "roxborough.JPG", alt: "Roxborough State Park, Colorado, USA" },
+  { file: "lajolla.JPG", alt: "La Jolla, California, USA" },
+  { file: "yosemite.jpg", alt: "Yosemite National Park, California, USA" },
+  { file: "deathvalley.jpg", alt: "Death Valley National Park, California, USA" },
+  { file: "cabo.JPG", alt: "Cabo San Lucas, Baja California Sur, Mexico" },
+  { file: "maui.jpg", alt: "Makena Beach, Maui, Hawaii, USA" },
+  { file: "marienplatz.jpg", alt: "Marienplatz, Munich, Germany" },
+  { file: "neuschwanstein.jpg", alt: "Neuschwanstein Schloss, Schwangau, Germany" },
+  { file: "hallstatt.jpg", alt: "Hallstatt, Upper Austria, Austria" },
+  { file: "olympiastadion.jpg", alt: "Olympic Park, Munich, Germany" },
+  { file: "salzburg.jpg", alt: "Salzburg, Austria" },
+  { file: "coronado.jpeg", alt: "Coronado Hotel, San Diego, California, USA" },
+  { file: "elmorro.jpeg", alt: "Castillo San Felipe Del Morro, San Juan, Puerto Rico, USA" },
+  { file: "oldsouthchurch.jpeg", alt: "Old South Church, Boston, Massachusetts, USA" },
+  { file: "boston.jpeg", alt: "Old State House, Boston, Massachusetts, USA" },
+  { file: "pabe_ghat.png", alt: "Pabe Ghat, Maharashtra, India" },
+  { file: "la_jolla_cove.png", alt: "La Jolla Cove, San Diego, California, USA" },
+  { file: "daytona.png", alt: "Daytona International Speedway, Daytona, Florida, USA" },
+  { file: "georgetown.png", alt: "Healey Hall, Georgetown University, Washington DC, USA" },
+  { file: "washington_monument.png", alt: "Washington Monument, Washington DC, USA" },
+  { file: "acorn_street.png", alt: "Acorn Street, Beacon Hill, Boston, Massachusetts, USA" },
+  { file: "nassau.jpeg", alt: "Nassau Hall (Old Nassau), Princeton, New Jersey, USA" },
+  { file: "tufts.jpeg", alt: "Tufts University, Medford, Massachusetts, USA" },
+  { file: "forsyth.jpeg", alt: "Forsyth Park, Savannah, Georgia, USA" },
+  { file: "govmansion.jpeg", alt: "Old Governor's Mansion, Milledgeville, Georgia, USA" },
+  { file: "deltaflightmuseum.jpeg", alt: "Delta Flight Museum, Atlanta, Georgia, USA" },
+  { file: "denver.jpeg", alt: "Writer Square, Denver, Colorado, USA" },
+  { file: "asakusa.jpeg", alt: "Senso-ji Five Story Pagoda, Asakusa, Tokyo, Japan" },
+  { file: "tokyo_skytree.jpeg", alt: "Tokyo Skytree, Sumida, Tokyo, Japan" },
+  { file: "fushimi_inari_shrine.jpeg", alt: "Fushimi Inari Shrine, Kyoto, Japan" },
+  { file: "imperial_palace.jpeg", alt: "Imperial Palace, Kyoto, Japan" },
+  { file: "kinkakuji.jpeg", alt: "Kinkaku-ji (Golden Pavilion), Kyoto, Japan" },
+  { file: "birdrock.jpeg", alt: "Bird Rock, La Jolla, California, USA" },
+  { file: "scripps_pier.jpeg", alt: "Scripps Pier, La Jolla, California, USA" },
+  { file: "torrey_pines_state_park.jpeg", alt: "Torrey Pines State Park, La Jolla, California, USA" },
+  { file: "times_square.jpeg", alt: "Times Square, New York City, New York, USA" },
+  { file: "excalibur_new_york_new_york.jpeg", alt: "Excalibur and New York New York Hotel and Casino, Las Vegas, Nevada, USA" },
+  { file: "pacific_beach.jpeg", alt: "Pacific Beach, San Diego, California, USA" },
 ];
+
+const requireImage = require.context('../img', false);
+
+const images = imageData.map(({ file, alt }) => ({
+  src: requireImage(`./${file}`).default,
+  alt,
+}));
 
 const Carousel = () => {
   // Random starting index

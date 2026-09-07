@@ -180,11 +180,15 @@ const Travel = () => {
       <ul style={legendStyle}>
         <li style={legendItemStyle}>
           <span style={dotStyle("#1e88e5")} />
-          Overarching cities or provinces
+          Overarching cities, states, or provinces
         </li>
         <li style={legendItemStyle}>
           <span style={dotStyle("#e53935")} />
-          Famous landmarks (national parks, monuments, etc.)
+          Famous/notable landmarks
+        </li>
+        <li style={legendItemStyle}>
+          <span style={dotStyle("#43a047")} />
+          National Parks
         </li>
         <li style={legendItemStyle}>
           <span style={dotStyle("#fdd835")} />
