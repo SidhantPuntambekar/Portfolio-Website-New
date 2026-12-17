@@ -77,7 +77,7 @@ import {
   FaOrcid,
   FaInstagram,
   FaTwitter,
-  FaReddit,
+  // FaReddit,
 } from "react-icons/fa";
 import { SiGooglescholar } from "react-icons/si";
 
@@ -124,9 +124,9 @@ const Header = () => {
           <a className="social" href="https://twitter.com/sidhantnp" target="_blank" rel="noreferrer">
             <FaTwitter style={iconStyle} />
           </a>
-          <a className="social" href="https://www.reddit.com/user/XLongshotz68" target="_blank" rel="noreferrer">
+          {/* <a className="social" href="https://www.reddit.com/user/XLongshotz68" target="_blank" rel="noreferrer">
             <FaReddit style={iconStyle} />
-          </a>
+          </a> */}
         </div>
       </div>
     </div>

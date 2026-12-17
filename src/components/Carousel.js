@@ -14,7 +14,7 @@ const imageData = [
   { file: "hallstatt.jpg", alt: "Hallstatt, Upper Austria, Austria" },
   { file: "olympiastadion.jpg", alt: "Olympic Park, Munich, Germany" },
   { file: "salzburg.jpg", alt: "Salzburg, Austria" },
-  { file: "coronado.jpeg", alt: "Coronado Hotel, San Diego, California, USA" },
+  { file: "coronado.jpeg", alt: "Hotel Del Coronado, San Diego, California, USA" },
   { file: "elmorro.jpeg", alt: "Castillo San Felipe Del Morro, San Juan, Puerto Rico, USA" },
   { file: "oldsouthchurch.jpeg", alt: "Old South Church, Boston, Massachusetts, USA" },
   { file: "boston.jpeg", alt: "Old State House, Boston, Massachusetts, USA" },
@@ -41,6 +41,12 @@ const imageData = [
   { file: "times_square.jpeg", alt: "Times Square, New York City, New York, USA" },
   { file: "excalibur_new_york_new_york.jpeg", alt: "Excalibur and New York New York Hotel and Casino, Las Vegas, Nevada, USA" },
   { file: "pacific_beach.jpeg", alt: "Pacific Beach, San Diego, California, USA" },
+  { file: "old_silver_beach.jpeg", alt: "Old Silver Beach, Falmouth, Massachusetts, USA" },
+  { file: "boston_harbor.jpeg", alt: "Boston Harbor, Boston, Massachusetts, USA" },
+  { file: "boston_charlestown.jpeg", alt: "Boston from Charlestown, Massachusetts, USA" },
+  { file: "charlestown_navy_yard.jpeg", alt: "Charlestown Navy Yard, Boston, Massachusetts, USA" },
+  { file: "harvard_medical_school.jpeg", alt: "Harvard Medical School, Boston, Massachusetts, USA" },
+  { file: "centennial_park_atl.jpeg", alt: "Centennial Olympic Park, Atlanta, Georgia, USA" },
 ];
 
 const requireImage = require.context('../img', false);
