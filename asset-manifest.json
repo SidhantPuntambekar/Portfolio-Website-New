@@ -1,17 +1,17 @@
 {
   "files": {
     "main.css": "/static/css/main.31f0ed03.chunk.css",
-    "main.js": "/static/js/main.18f4a87a.chunk.js",
-    "main.js.map": "/static/js/main.18f4a87a.chunk.js.map",
+    "main.js": "/static/js/main.8f58916d.chunk.js",
+    "main.js.map": "/static/js/main.8f58916d.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.4b50b2e0.js",
     "runtime-main.js.map": "/static/js/runtime-main.4b50b2e0.js.map",
-    "static/js/2.760dbb1b.chunk.js": "/static/js/2.760dbb1b.chunk.js",
-    "static/js/2.760dbb1b.chunk.js.map": "/static/js/2.760dbb1b.chunk.js.map",
+    "static/js/2.c474629b.chunk.js": "/static/js/2.c474629b.chunk.js",
+    "static/js/2.c474629b.chunk.js.map": "/static/js/2.c474629b.chunk.js.map",
     "static/js/3.babfa3ae.chunk.js": "/static/js/3.babfa3ae.chunk.js",
     "static/js/3.babfa3ae.chunk.js.map": "/static/js/3.babfa3ae.chunk.js.map",
     "index.html": "/index.html",
     "static/css/main.31f0ed03.chunk.css.map": "/static/css/main.31f0ed03.chunk.css.map",
-    "static/js/2.760dbb1b.chunk.js.LICENSE.txt": "/static/js/2.760dbb1b.chunk.js.LICENSE.txt",
+    "static/js/2.c474629b.chunk.js.LICENSE.txt": "/static/js/2.c474629b.chunk.js.LICENSE.txt",
     "static/media/SidhantPuntambekarResume2026-2027.e2a16634.pdf": "/static/media/SidhantPuntambekarResume2026-2027.e2a16634.pdf",
     "static/media/acorn_street.png": "/static/media/acorn_street.66ce9f1a.png",
     "static/media/anschutz.png": "/static/media/anschutz.e28c06ac.png",
@@ -84,8 +84,8 @@
   },
   "entrypoints": [
     "static/js/runtime-main.4b50b2e0.js",
-    "static/js/2.760dbb1b.chunk.js",
+    "static/js/2.c474629b.chunk.js",
     "static/css/main.31f0ed03.chunk.css",
-    "static/js/main.18f4a87a.chunk.js"
+    "static/js/main.8f58916d.chunk.js"
   ]
 }
