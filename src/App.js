@@ -10,6 +10,8 @@ import Carousel from "./components/Carousel.js";
 import Travel from "./components/Travel.js";
 import HistoryBlog from "./components/pages/HistoryBlog.js";
 import ChessBlog from "./components/pages/ChessBlog.js";
+import Contact from "./components/pages/Contact.js";
+import Navbar from "./components/Navbar.js";
 
 function App(props) {
   const [buttonPopup, setButtonPopup] = useState(false);
@@ -26,13 +28,14 @@ function App(props) {
       case "home":
         return (
           <>
-            <About />
-            <Education />
-            <Experiences />
-            <Projects />
-            <Blog setCurrentPage={setCurrentPage} />
-            <Travel />
-            <Carousel />
+            <section id="about"><About /></section>
+            <section id="education"><Education /></section>
+            <section id="experience"><Experiences /></section>
+            <section id="projects"><Projects /></section>
+            <section id="travel"><Travel /></section>
+            <section id="photos"><Carousel /></section>
+            <section id="blog"><Blog setCurrentPage={setCurrentPage} /></section>
+            <section id="contact"><Contact /></section>
           </>
         );
       case "history":
@@ -47,6 +50,7 @@ function App(props) {
   return (
     <div>
       <Header />
+      {currentPage === "home" && <Navbar />}
       <div style={style}>
         {renderPage()}
       </div>

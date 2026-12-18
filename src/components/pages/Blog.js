@@ -32,6 +32,9 @@ const Blog = ({ setCurrentPage }) => {
     backgroundColor: "#EEA47FFF",
     fontWeight: "bold",
     color: "black",
+    fontSize: "0.9rem",
+    padding: "8px 24px",
+    margin: "8px 0",
     "&:hover": {
       backgroundColor: "#EEA47FFF",
     },
@@ -65,7 +68,7 @@ const Blog = ({ setCurrentPage }) => {
               </CardContent>
               <CardActions sx={{ justifyContent: "center" }}>
                 <Button
-                  size="small"
+                  size="large"
                   variant="text"
                   onClick={() => {
                     setCurrentPage("history");
@@ -100,7 +103,7 @@ const Blog = ({ setCurrentPage }) => {
               </CardContent>
               <CardActions sx={{ justifyContent: "center" }}>
                 <Button
-                  size="small"
+                  size="large"
                   variant="text"
                   onClick={() => {
                     setCurrentPage("chess");
